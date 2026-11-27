@@ -3,7 +3,7 @@
 <h3 align="center">Computer Science Student | Software Developer Intern</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Backend+API+%26+Database+Enthusiast;Workflow+Automation+Builder;Always+Learning+New+Tech" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Music+Sharing+Platform+Developer;AI+Beach+Travel+Assistant+Developer;Always+Learning+New+Tech" alt="Typing SVG" />
 </p>
 
 ---
@@ -11,9 +11,10 @@
 ### 🙋‍♂️ About Me
 
 - 🎓 Computer Science and Software Development student
-- 💻 Interested in **full-stack web development**, **backend APIs**, **databases**, and **workflow automation**
-- 🧪 Apply a software quality mindset through test case design, API testing, input validation, user flow testing, and bug reporting
-- 📍 Based in **Saimai, Bangkok, Thailand**
+- 💻 Interested in full-stack web development, backend APIs, databases, and AI applications
+- 🎵 Interested in building music platforms and audio-sharing systems
+- 🤖 Interested in AI chatbot development and workflow automation
+- 📍 Based in Saimai, Bangkok, Thailand
 - 📫 Email: **thanakon.dat@gmail.com**
 
 ---
@@ -53,28 +54,27 @@
 **Remote Access Tools**
 
 ![AnyDesk](https://img.shields.io/badge/AnyDesk-EF443B?style=flat-square&logo=anydesk&logoColor=white)
-![UltraViewer](https://img.shields.io/badge/UltraViewer-1677C8?style=flat-square&logoColor=white)
+![UltraViewer](https://img.shields.io/badge/UltraViewer-1677C8?style=flat-square)
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 🏍️ Motorcycle Store E-Commerce Platform
-*Full-Stack Developer & Tester*
+#### 🎵 Music Sharing Platform
+*Full-Stack Web Developer*
 
-- Developed a motorcycle e-commerce web application using **C#, ASP.NET MVC, JavaScript, AJAX, SQL Server, and Docker**
-- Designed and implemented core features such as product listing, user flow, database operations, and system interaction
-- Tested APIs using **Postman** to validate request/response data, HTTP methods, and error handling
-- Designed test cases for functionality, input validation, user flow, and data operations
+- Developed a web-based music platform that allows users to upload, share, and manage music and sound files.
+- Designed user interfaces for music browsing, audio playback, and user profile management.
+- Implemented music upload functionality and audio file management.
+- Developed backend functionality to manage user information, music uploads, and database operations.
 
-#### 🤖 AI Chatbot & n8n Automation Project
-*AI Developer & Workflow Automation Developer*
+#### 🌊 AI Beach Travel Assistant
+*AI Developer & Web Developer*
 
-- Built an AI chatbot system using **Python and AI models**
-- Prepared training data from CSV, text, websites, and PDF files
-- Developed automated workflows using **n8n** to connect forms, APIs, webhooks, Google Sheets, LINE, and Discord
-- Integrated AI APIs and automation workflows to process user input and generate responses
-- Tested model responses, workflow execution, API responses, data mapping, and error handling
+- Developed an AI-powered chatbot that answers questions about beach destinations and travel.
+- Integrated AI technology to understand user questions and generate relevant responses.
+- Designed a user-friendly web interface for interacting with the AI assistant.
+- Provided travel information and recommendations related to beaches and tourism.
 
 ---
 
