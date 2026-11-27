@@ -1,4 +1,5 @@
-<h1 align="center">Hi 👋, I'm Thanakon Dathong (Ing)</h1>
+# Hi 👋, I'm Thanakon Dathong (Ing)
+
 <h3 align="center">Computer Science Student | Software Developer Intern</h3>
 
 <p align="center">
@@ -12,7 +13,7 @@
 - 🎓 Computer Science & Software Development student at **Sripatum University**
 - 💻 Interested in **full-stack web development**, **backend APIs**, **databases**, and **workflow automation**
 - 🧪 Apply a **software quality mindset** — test case design, API testing, input validation, and bug reporting
-- 📍 Based in Bangkok, Thailand
+- 📍 Based in **Saimai, Bangkok, Thailand**
 - 📫 Reach me at **thanakon.dat@gmail.com**
 
 ---
@@ -52,15 +53,12 @@
 
 ### 🎓 Education
 
-| | |
+| Institution | Details |
 |---|---|
 | **Sripatum University** | Computer Science and Software Development |
-| 2023 – Present | GPX: 3.00 (3 Semesters) |
-
-| | |
-|---|---|
+| 2023 – Present | GPA: **2.51** (3 Semesters) |
 | **Hua Hin Vittayalai School** | English-Mathematics Program |
-| 2020 – 2023 | GPX: 2.88|
+| 2020 – 2023 | GPA: **2.88** |
 
 ---
 
@@ -68,6 +66,7 @@
 
 #### 🏍️ Motorcycle Store E-Commerce Platform
 *Full-Stack Developer & Tester*
+
 - Developed a motorcycle e-commerce web application using C#, ASP.NET MVC, JavaScript, AJAX, SQL Server, and Docker
 - Designed and implemented core features such as product listing, user flow, database operations, and system interaction
 - Tested APIs using Postman to validate request/response data, HTTP methods, and error handling
@@ -75,6 +74,7 @@
 
 #### 🤖 AI Chatbot & n8n Automation Project
 *AI Developer & Workflow Automation Developer*
+
 - Built an AI chatbot system using Python and AI models, with training data prepared from CSV, text, websites, and PDF files
 - Developed automated workflows using n8n to connect forms, APIs, webhooks, Google Sheets, LINE, and Discord
 - Integrated AI APIs and automation workflows to process user input and generate responses
@@ -86,4 +86,4 @@
 
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:thanakon.dat@gmail.com)
 
-📞 064-434-2701 &nbsp;|&nbsp; 📍 Bangkok, Thailand
+📞 064-434-2701 &nbsp;|&nbsp; 📍 Saimai, Bangkok, Thailand
